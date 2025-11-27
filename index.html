@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rahul Rathod | Network Consultant</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Portfolio of Rahul Rathod, Network Consultant with 4+ years of experience in enterprise networking, security and wireless solutions." />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --bg-alt: #020617;
+      --card: #020617;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --text: #e5e7eb;
+      --muted: #9ca3af;
+      --border: rgba(148, 163, 184, 0.25);
+      --radius-lg: 18px;
+      --radius-xl: 999px;
+      --shadow-soft: 0 18px 40px rgba(15, 23, 42, 0.7);
+      --shadow-subtle: 0 10px 30px rgba(15, 23, 42, 0.6);
+      --max-width: 1100px;
+      --transition-fast: 160ms ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: radial-gradient(circle at top, #1f2937 0, #020617 40%, #000 100%);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* NAVBAR */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(18px);
+      background: linear-gradient(to bottom, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.8), transparent);
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.9rem 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .brand-avatar {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 2px solid var(--accent);
+      background: radial-gradient(circle at 30% 0, #38bdf8, #0f172a);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.9rem;
+      color: #e0f2fe;
+      box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.7);
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .brand-name {
+      font-size: 0.98rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .brand-role {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      font-size: 0.86rem;
+    }
+
+    .nav-links a {
+      padding: 0.45rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      color: var(--muted);
+      transition: background var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast), transform 120ms ease-out;
+    }
+
+    .nav-links a:hover {
+      background: rgba(15, 23, 42, 0.9);
+      border-color: rgba(148, 163, 184, 0.35);
+      color: var(--text);
+      transform: translateY(-1px);
+    }
+
+    .nav-cta {
+      padding: 0.5rem 1rem;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(56, 189, 248, 0.6);
+      background: radial-gradient(circle at top left, rgba(56, 189, 248, 0.4), rgba(15, 23, 42, 1));
+      color: #e0f2fe;
+      font-weight: 500;
+      box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.9);
+    }
+
+    .nav-cta:hover {
+      background: radial-gradient(circle at top, rgba(56, 189, 248, 0.55), rgba(15, 23, 42, 1));
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 720px) {
+      .nav-links {
+        display: none;
+      }
+    }
+
+    /* HERO */
+    .hero {
+      padding: 3.5rem 0 2.5rem;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.2fr);
+      gap: 2rem;
+      align-items: center;
+    }
+
+    @media (max-width: 880px) {
+      .hero-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .tagline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.25rem 0.6rem;
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(56, 189, 248, 0.4);
+      background: rgba(15, 23, 42, 0.85);
+      color: #e0f2fe;
+      font-size: 0.8rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .tag-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: #22c55e;
+      box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.2);
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 3vw + 1.5rem, 3.1rem);
+      line-height: 1.08;
+      margin-bottom: 0.8rem;
+      letter-spacing: -0.03em;
+    }
+
+    .hero-title span {
+      color: #e0f2fe;
+    }
+
+    .hero-subtitle {
+      font-size: 0.98rem;
+      max-width: 40rem;
+      color: var(--muted);
+      margin-bottom: 1.4rem;
+    }
+
+    .hero-highlight {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.4rem 0.7rem;
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: var(--radius-xl);
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      font-size: 0.8rem;
+      margin-bottom: 1.4rem;
+      color: #cbd5f5;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-bottom: 1.6rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      font-size: 0.9rem;
+      padding: 0.7rem 1.2rem;
+      border-radius: var(--radius-xl);
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: background var(--transition-fast), border-color var(--transition-fast), transform 120ms ease-out, box-shadow 160ms ease;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+      border-color: rgba(56, 189, 248, 0.6);
+      color: #0b1220;
+      font-weight: 600;
+      box-shadow: 0 14px 30px rgba(56, 189, 248, 0.45);
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 18px 38px rgba(56, 189, 248, 0.55);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      border-color: rgba(148, 163, 184, 0.5);
+      color: var(--text);
+    }
+
+    .btn-ghost:hover {
+      background: rgba(15, 23, 42, 0.9);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.4rem;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+
+    .hero-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .hero-meta-label {
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      font-size: 0.72rem;
+      color: #64748b;
+    }
+
+    .hero-meta-value {
+      font-weight: 500;
+      color: #e5e7eb;
+    }
+
+    /* HERO CARD (RIGHT) */
+    .hero-card {
+      background: radial-gradient(circle at top, rgba(56, 189, 248, 0.1), rgba(15, 23, 42, 1));
+      border-radius: 24px;
+      padding: 1.4rem 1.3rem;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      box-shadow: var(--shadow-soft);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .hero-card-title {
+      font-weight: 600;
+      font-size: 0.86rem;
+      color: #e2e8f0;
+    }
+
+    .hero-chip-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .chip {
+      border-radius: 999px;
+      padding: 0.25rem 0.7rem;
+      font-size: 0.75rem;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      background: rgba(15, 23, 42, 0.85);
+      color: #cbd5f5;
+    }
+
+    .chip-accent {
+      border-color: rgba(56, 189, 248, 0.7);
+      background: rgba(15, 23, 42, 0.95);
+      color: #e0f2fe;
+    }
+
+    .hero-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 0.7rem;
+    }
+
+    .stat-card {
+      border-radius: 16px;
+      border: 1px solid rgba(148, 163, 184, 0.3);
+      background: rgba(15, 23, 42, 0.92);
+      padding: 0.7rem 0.75rem;
+      font-size: 0.75rem;
+    }
+
+    .stat-label {
+      color: var(--muted);
+      margin-bottom: 0.2rem;
+    }
+
+    .stat-value {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: #e5e7eb;
+    }
+
+    .stat-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.72rem;
+      margin-top: 0.2rem;
+      color: #a5b4fc;
+    }
+
+    .stat-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: #38bdf8;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 2.5rem 0;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      margin-bottom: 1.4rem;
+    }
+
+    .section-title {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.2em;
+      color: #9ca3af;
+    }
+
+    .section-subtitle {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    /* ABOUT */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 3fr) minmax(0, 2.2fr);
+      gap: 1.7rem;
+    }
+
+    @media (max-width: 880px) {
+      .about-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: var(--radius-lg);
+      padding: 1.2rem 1.3rem;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .about-body {
+      font-size: 0.95rem;
+      color: var(--muted);
+    }
+
+    .about-body p + p {
+      margin-top: 0.65rem;
+    }
+
+    .about-list {
+      list-style: none;
+      margin-top: 0.8rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+      gap: 0.6rem;
+      font-size: 0.86rem;
+    }
+
+    .about-list li {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      color: #cbd5f5;
+    }
+
+    .bullet {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.18);
+    }
+
+    .about-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0.8rem;
+      font-size: 0.85rem;
+    }
+
+    .about-meta-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.15rem;
+    }
+
+    .about-meta-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.13em;
+      color: #64748b;
+    }
+
+    .about-meta-value {
+      color: #e5e7eb;
+      font-weight: 500;
+    }
+
+    /* SKILLS */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 2.2fr);
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 960px) {
+      .skills-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+    }
+
+    .pill {
+      padding: 0.35rem 0.8rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      background: rgba(15, 23, 42, 0.9);
+      color: #e5e7eb;
+      white-space: nowrap;
+    }
+
+    .pill-strong {
+      border-color: rgba(56, 189, 248, 0.8);
+      background: var(--accent-soft);
+      color: #e0f2fe;
+    }
+
+    .skill-columns {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 0.9rem;
+      font-size: 0.85rem;
+    }
+
+    .skill-group-title {
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: #9ca3af;
+      margin-bottom: 0.4rem;
+    }
+
+    .skill-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      color: #e5e7eb;
+    }
+
+    .skill-list span {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+
+    /* EXPERIENCE */
+    .timeline {
+      position: relative;
+      padding-left: 1.2rem;
+      border-left: 1px solid rgba(55, 65, 81, 0.7);
+      margin-top: 0.2rem;
+    }
+
+    .timeline-item {
+      position: relative;
+      margin-bottom: 1.2rem;
+      padding-left: 0.5rem;
+    }
+
+    .timeline-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--accent);
+      border: 2px solid #020617;
+      position: absolute;
+      left: -1.25rem;
+      top: 0.3rem;
+      box-shadow: 0 0 0 4px rgba(56, 189, 248, 0.16);
+    }
+
+    .timeline-role {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: #e5e7eb;
+    }
+
+    .timeline-meta {
+      font-size: 0.8rem;
+      color: #9ca3af;
+      margin-bottom: 0.3rem;
+    }
+
+    .timeline-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .badge {
+      font-size: 0.72rem;
+      padding: 0.15rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      color: #cbd5f5;
+    }
+
+    .timeline-desc {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .timeline-desc ul {
+      list-style: none;
+      padding-left: 0;
+      margin-top: 0.3rem;
+    }
+
+    .timeline-desc li {
+      margin-bottom: 0.15rem;
+    }
+
+    /* CERTIFICATIONS & CONTACT */
+    .two-col {
+      display: grid;
+      grid-template-columns: minmax(0, 1.4fr) minmax(0, 2fr);
+      gap: 1.5rem;
+    }
+
+    @media (max-width: 880px) {
+      .two-col {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    .cert-list {
+      list-style: none;
+      font-size: 0.88rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .cert-item-title {
+      font-weight: 500;
+      color: #e5e7eb;
+    }
+
+    .cert-item-org {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 0.8rem;
+      font-size: 0.85rem;
+    }
+
+    .contact-item {
+      display: flex;
+      flex-direction: column;
+      gap: 0.2rem;
+    }
+
+    .contact-label {
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: #64748b;
+    }
+
+    .contact-value a {
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 3px;
+    }
+
+    .contact-value {
+      color: #e5e7eb;
+      word-break: break-word;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 1.8rem 0 2.2rem;
+      border-top: 1px solid rgba(51, 65, 85, 0.8);
+      margin-top: 1.5rem;
+      font-size: 0.8rem;
+      color: #6b7280;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+    }
+
+    .footer-links a {
+      text-decoration: underline;
+      text-decoration-style: dotted;
+      text-underline-offset: 2px;
+    }
+
+    @media (max-width: 640px) {
+      .hero {
+        padding-top: 2.5rem;
+      }
+
+      footer {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <!-- NAV -->
+    <header class="navbar">
+      <div class="container navbar-inner">
+        <div class="brand">
+          <div class="brand-avatar">RR</div>
+          <div class="brand-text">
+            <div class="brand-name">Rahul Rathod</div>
+            <div class="brand-role">Network Consultant · Infosys Ltd</div>
+          </div>
+        </div>
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#experience">Experience</a>
+          <a href="#certs">Certifications</a>
+          <a href="#contact">Contact</a>
+          <a href="#contact" class="nav-cta">Let’s talk</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="container hero-grid">
+          <div>
+            <div class="tagline">
+              <span class="tag-dot"></span>
+              Available for network consulting engagements
+            </div>
+            <h1 class="hero-title">
+              <span>Network Consultant</span><br />
+              Designing secure, resilient enterprise networks.
+            </h1>
+            <p class="hero-subtitle">
+              Professional and certified Network Engineer with 4+ years of experience
+              designing, implementing and maintaining enterprise networks. Comfortable
+              across campus, data center and wireless environments with Cisco, Aruba,
+              Ruckus, Avaya and Juniper platforms.
+            </p>
+            <div class="hero-highlight">
+              From HLD/LLD and wireless heatmaps to NOC operations, I help teams move
+              from “it should work” to “it works, every day.”
+            </div>
+            <div class="hero-actions">
+              <a href="#contact" class="btn btn-primary">
+                Contact me
+              </a>
+              <a href="#experience" class="btn btn-ghost">
+                View experience
+              </a>
+            </div>
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <div class="hero-meta-label">Current role</div>
+                <div class="hero-meta-value">Network Consultant · Infosys Ltd</div>
+              </div>
+              <div class="hero-meta-item">
+                <div class="hero-meta-label">Location</div>
+                <div class="hero-meta-value">Pune, Maharashtra, India</div>
+              </div>
+              <div class="hero-meta-item">
+                <div class="hero-meta-label">Languages</div>
+                <div class="hero-meta-value">English · Hindi · Gujarati</div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="hero-card">
+            <div class="hero-card-header">
+              <div>
+                <div class="hero-card-title">Network Profile Snapshot</div>
+                <div style="font-size: 0.76rem; color: #94a3b8;">
+                  Focus on enterprise networking, security & wireless
+                </div>
+              </div>
+              <div style="font-size: 0.75rem; color: #9ca3af;">Since 2018</div>
+            </div>
+
+            <div class="hero-chip-row">
+              <div class="chip chip-accent">Cisco · Aruba · Ruckus · Juniper</div>
+              <div class="chip">HLD &amp; LLD Design</div>
+              <div class="chip">NOC &amp; Incident Management</div>
+              <div class="chip">Firewalls &amp; VPNs</div>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-card">
+                <div class="stat-label">Experience</div>
+                <div class="stat-value">4+ years</div>
+                <div class="stat-pill">
+                  <span class="stat-dot"></span>
+                  Enterprise networking
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-label">Key Vendors</div>
+                <div class="stat-value">Cisco, Aruba</div>
+                <div style="font-size: 0.75rem; color: #94a3b8;">
+                  Ruckus · Avaya · Juniper
+                </div>
+              </div>
+              <div class="stat-card">
+                <div class="stat-label">Specialization</div>
+                <div class="stat-value">Design &amp; NOC</div>
+                <div style="font-size: 0.75rem; color: #94a3b8;">
+                  SD-WAN · Wireless · Security
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">About</h2>
+            <p class="section-subtitle">
+              From on-site operations to consulting, I’ve seen networks from the cable tray
+              to the boardroom presentation.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <div class="card">
+              <div class="about-body">
+                <p>
+                  I started in hands-on roles managing LAN/WLAN, cabling and edge devices,
+                  then moved into NOC operations and, more recently, network architecture
+                  and consulting for enterprise clients.
+                </p>
+                <p>
+                  Today I work as a Network Consultant at Infosys, taking requirements from
+                  stakeholders, designing solutions, preparing HLD/LLD, creating bills of
+                  material, and guiding technical teams to deliver stable and secure networks.
+                </p>
+                <ul class="about-list">
+                  <li>
+                    <span class="bullet"></span>
+                    Technical Architect responsibilities for enterprise clients
+                  </li>
+                  <li>
+                    <span class="bullet"></span>
+                    Wireless heatmaps, HLD/LLD &amp; SOW documentation
+                  </li>
+                  <li>
+                    <span class="bullet"></span>
+                    NOC experience with ScienceLogic, SolarWinds &amp; Meraki
+                  </li>
+                  <li>
+                    <span class="bullet"></span>
+                    Firewalls, VPNs &amp; routing (ASA, Palo Alto, DMVPN, OSPF, EIGRP)
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="about-meta-grid">
+                <div class="about-meta-item">
+                  <div class="about-meta-label">Current role</div>
+                  <div class="about-meta-value">
+                    Network Consultant · Infosys Ltd
+                  </div>
+                </div>
+                <div class="about-meta-item">
+                  <div class="about-meta-label">Based in</div>
+                  <div class="about-meta-value">Pune, Maharashtra, India</div>
+                </div>
+                <div class="about-meta-item">
+                  <div class="about-meta-label">Total experience</div>
+                  <div class="about-meta-value">4+ years in networking</div>
+                </div>
+                <div class="about-meta-item">
+                  <div class="about-meta-label">Education</div>
+                  <div class="about-meta-value">
+                    Diploma in Electronics &amp; Communication Engineering<br />
+                    Government Polytechnic Jamnagar
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Skills</h2>
+            <p class="section-subtitle">
+              Strong in Cisco &amp; enterprise switching, confident across wireless, routing,
+              security and NOC tooling.
+            </p>
+          </div>
+
+          <div class="skills-grid">
+            <div class="card">
+              <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 0.8rem;">
+                My core technical strengths center on Cisco networking, switching, routing
+                and wireless, complemented by hands-on experience with firewalls, VPNs
+                and monitoring platforms.
+              </p>
+              <div class="pill-row">
+                <span class="pill pill-strong">Cisco Systems products</span>
+                <span class="pill pill-strong">Network switches</span>
+                <span class="pill pill-strong">Aruba switches</span>
+                <span class="pill">Cisco WLC &amp; Ruckus wireless</span>
+                <span class="pill">Nexus · DMVPN · OSPF · EIGRP</span>
+                <span class="pill">ASA &amp; Palo Alto firewalls</span>
+                <span class="pill">SolarWinds · ScienceLogic · Meraki Cloud</span>
+              </div>
+            </div>
+
+            <div class="card">
+              <div class="skill-columns">
+                <div>
+                  <div class="skill-group-title">Networking</div>
+                  <ul class="skill-list">
+                    <li>Cisco Catalyst &amp; Nexus switches</li>
+                    <li>HP &amp; Aruba switches</li>
+                    <li>LAN / WLAN design &amp; support</li>
+                    <li>Wireless heatmaps &amp; planning <span>(Cisco, Ruckus)</span></li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="skill-group-title">Routing &amp; Security</div>
+                  <ul class="skill-list">
+                    <li>DMVPN tunnels, OSPF, EIGRP</li>
+                    <li>Cisco ASA &amp; Palo Alto firewalls</li>
+                    <li>Checkpoint &amp; Cyberoam (L1 support)</li>
+                    <li>Pulse Secure VPN, VPN policies</li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="skill-group-title">Operations &amp; Tools</div>
+                  <ul class="skill-list">
+                    <li>SolarWinds, ScienceLogic, Cisco Meraki Cloud</li>
+                    <li>ServiceNow CMDB &amp; incident mgmt</li>
+                    <li>JIRA ITIL, RCA documentation</li>
+                    <li>Change planning &amp; action plans</li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="skill-group-title">Consulting &amp; Design</div>
+                  <ul class="skill-list">
+                    <li>HLD &amp; LLD using MS Visio</li>
+                    <li>SOW &amp; solution documentation</li>
+                    <li>Bill of Material (Cisco CCW &amp; IRIS)</li>
+                    <li>Client requirement gathering &amp; presentations</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section id="experience">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Experience</h2>
+            <p class="section-subtitle">
+              Progression from on-site engineer to NOC specialist to network consultant and
+              technical architect.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="timeline">
+
+              <!-- Infosys Consultant -->
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Consultant (Network)</div>
+                <div class="timeline-meta">
+                  Infosys Ltd · Pune, Maharashtra, India · Nov 2024 – Present
+                </div>
+                <div class="timeline-badges">
+                  <span class="badge">Technical Architect</span>
+                  <span class="badge">Wireless design</span>
+                  <span class="badge">HLD &amp; LLD</span>
+                </div>
+                <div class="timeline-desc">
+                  <ul>
+                    <li>Acting as Technical Architect for enterprise clients.</li>
+                    <li>Gathering network &amp; security requirements and translating them into solution designs.</li>
+                    <li>Preparing wireless heatmaps and detailed HLD/LLD using MS Visio.</li>
+                    <li>Supporting account &amp; sales teams with SOWs and solution documentation.</li>
+                    <li>Building Bills of Material via Cisco CCW and IRIS.</li>
+                    <li>Leading and mentoring a team of Technical Architects.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Infosys Senior Associate Consultant -->
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Senior Associate Consultant</div>
+                <div class="timeline-meta">
+                  Infosys Ltd · Pune, Maharashtra, India · Nov 2021 – Nov 2024
+                </div>
+                <div class="timeline-badges">
+                  <span class="badge">Network architecture</span>
+                  <span class="badge">Solution design</span>
+                </div>
+                <div class="timeline-desc">
+                  <ul>
+                    <li>Owned technical architecture responsibilities for multiple clients.</li>
+                    <li>Designed network &amp; security solutions aligned to customer requirements.</li>
+                    <li>Delivered HLD, LLD, SOW and BOM artifacts for implementation teams.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- NW9 Multifaceted -->
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Senior Network Specialist (L2 NOC)</div>
+                <div class="timeline-meta">
+                  NW9 Multifaceted · Ahmedabad, Gujarat, India · Apr 2021 – Nov 2021
+                </div>
+                <div class="timeline-badges">
+                  <span class="badge">L2 NOC</span>
+                  <span class="badge">ScienceLogic</span>
+                  <span class="badge">Cisco Meraki</span>
+                </div>
+                <div class="timeline-desc">
+                  <ul>
+                    <li>Handled L2 network tickets escalated from L1 for international clients.</li>
+                    <li>Monitored and managed network infrastructure via ScienceLogic NMS and Cisco Meraki Cloud.</li>
+                    <li>Ensured site-to-site connectivity using DMVPN, OSPF and EIGRP.</li>
+                    <li>Supported data center health on Nexus switches and managed ASA &amp; Palo Alto firewalls.</li>
+                    <li>Prepared RCA documents and change action plans; worked on JIRA ITIL requests.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Net Connect -->
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Network Engineer</div>
+                <div class="timeline-meta">
+                  Net Connect Pvt Ltd · Anjar, Gujarat, India · Oct 2020 – Apr 2021
+                </div>
+                <div class="timeline-badges">
+                  <span class="badge">Central NOC</span>
+                  <span class="badge">SolarWinds</span>
+                  <span class="badge">Cisco &amp; Aruba</span>
+                </div>
+                <div class="timeline-desc">
+                  <ul>
+                    <li>Part of central NOC, supporting Welspun Group worldwide with IBM.</li>
+                    <li>Monitored critical links, services and devices via SolarWinds.</li>
+                    <li>Configured access, distribution and core layer switches (Cisco, HP, Aruba).</li>
+                    <li>Set up and troubleshot Cisco &amp; Ruckus wireless networks (WLC-based).</li>
+                    <li>Provided L1 support for Checkpoint &amp; Cyberoam firewalls and Pulse Secure VPN.</li>
+                    <li>Coordinated with ISPs for MPLS and ILL issues and maintained detailed documentation.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Adani Ports -->
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Network Engineer</div>
+                <div class="timeline-meta">
+                  Adani Port &amp; Special Economic Zone Ltd · Jul 2019 – Oct 2020
+                </div>
+                <div class="timeline-badges">
+                  <span class="badge">On-site support</span>
+                  <span class="badge">LAN &amp; WLAN</span>
+                </div>
+                <div class="timeline-desc">
+                  <ul>
+                    <li>Provided on-site network support for Adani Ports &amp; SEZ Mundra.</li>
+                    <li>Handled day-to-day LAN/WLAN monitoring and incident tracking via ServiceNow.</li>
+                    <li>Maintained network diagrams and inventory using SolarWinds and CMDB.</li>
+                    <li>Configured Cisco L2/L3 switches, WLCs, APs and Ruckus P2P links.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <!-- Smile Infotech -->
+              <article class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role">Network Engineer</div>
+                <div class="timeline-meta">
+                  Smile Infotech · Jamnagar Area, India · Oct 2018 – Jun 2019
+                </div>
+                <div class="timeline-desc">
+                  <ul>
+                    <li>Worked on computer hardware repairs and assembly.</li>
+                    <li>Installed and supported digital and analog CCTV solutions.</li>
+                  </ul>
+                </div>
+              </article>
+
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CERTIFICATIONS & CONTACT -->
+      <section id="certs">
+        <div class="container">
+          <div class="section-header">
+            <h2 class="section-title">Certifications &amp; Contact</h2>
+            <p class="section-subtitle">
+              Certified on Juniper and Cisco SD-WAN, with active presence on LinkedIn and a
+              networking blog.
+            </p>
+          </div>
+
+          <div class="two-col">
+            <!-- Certifications & Publications -->
+            <div class="card">
+              <h3 style="font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.18em; color: #9ca3af; margin-bottom: 0.8rem;">
+                Certifications
+              </h3>
+              <ul class="cert-list">
+                <li>
+                  <div class="cert-item-title">Juniper Networks Certified Associate, Junos (JNCIA-Junos)</div>
+                  <div class="cert-item-org">Juniper Networks</div>
+                </li>
+                <li>
+                  <div class="cert-item-title">Cisco Certified Specialist – Enterprise SD-WAN Implementation</div>
+                  <div class="cert-item-org">Cisco Systems</div>
+                </li>
+              </ul>
+
+              <h3 style="font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.18em; color: #9ca3af; margin: 1.2rem 0 0.6rem;">
+                Publications &amp; writing
+              </h3>
+              <p style="font-size: 0.86rem; color: var(--muted); margin-bottom: 0.35rem;">
+                I share configuration notes and study material here:
+              </p>
+              <p style="font-size: 0.86rem;">
+                <a href="http://ciscoccnastudy.blogspot.com" target="_blank" rel="noreferrer">
+                  ciscoccnastudy.blogspot.com
+                </a>
+              </p>
+            </div>
+
+            <!-- Contact -->
+            <div class="card" id="contact">
+              <h3 style="font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.18em; color: #9ca3af; margin-bottom: 0.8rem;">
+                Contact
+              </h3>
+              <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 0.9rem;">
+                For opportunities, consulting or collaborations, feel free to reach out via email
+                or LinkedIn. I’m open to roles involving network design, architecture or advanced
+                NOC operations.
+              </p>
+
+              <div class="contact-grid">
+                <div class="contact-item">
+                  <div class="contact-label">Email</div>
+                  <div class="contact-value">
+                    <a href="mailto:rahul.rathod54@gmail.com">rahul.rathod54@gmail.com</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-label">Phone</div>
+                  <div class="contact-value">
+                    <a href="tel:+919408280753">+91 94082 80753</a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-label">LinkedIn</div>
+                  <div class="contact-value">
+                    <a href="https://www.linkedin.com/in/rahul1054" target="_blank" rel="noreferrer">
+                      linkedin.com/in/rahul1054
+                    </a>
+                  </div>
+                </div>
+                <div class="contact-item">
+                  <div class="contact-label">Location</div>
+                  <div class="contact-value">
+                    G-509, Panchamrut Society,<br />
+                    MP Shah Udhyognagar,<br />
+                    Jamnagar – 361002, India
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="container footer-inner">
+        <div>© <span id="year"></span> Rahul Rathod. All rights reserved.</div>
+        <div class="footer-links">
+          <a href="#top">Back to top</a>
+          <a href="mailto:rahul.rathod54@gmail.com">Email</a>
+          <a href="https://www.linkedin.com/in/rahul1054" target="_blank" rel="noreferrer">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Set current year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
+      anchor.addEventListener("click", function (e) {
+        var targetId = this.getAttribute("href");
+        if (targetId === "#" || targetId.length === 0) return;
+        var target = document.querySelector(targetId);
+        if (!target) return;
+
+        e.preventDefault();
+        window.scrollTo({
+          top: target.offsetTop - 80,
+          behavior: "smooth"
+        });
+      });
+    });
+  </script>
+</body>
+</html>
